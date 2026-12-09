@@ -1,0 +1,208 @@
+/* إعدادات عامة ومتغيرات الألوان */
+:root {
+    --bg-color: #f4f7f9;
+    --card-bg: #ffffff;
+    --text-color: #2c3e50;
+    --primary-color: #1e6091;
+    --primary-hover: #164a70;
+    --secondary-color: #52796f;
+    --border-color: #e0e6ed;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* ألوان الوضع الليلي (تُفعّل عبر JavaScript) */
+body.dark-mode {
+    --bg-color: #121820;
+    --card-bg: #1c2532;
+    --text-color: #e2e8f0;
+    --primary-color: #38bdf8;
+    --primary-hover: #0284c7;
+    --secondary-color: #4ade80;
+    --border-color: #2d3748;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.8;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* تنسيق الترويسة */
+.main-header {
+    background-color: var(--card-bg);
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 3px solid var(--primary-color);
+    margin-bottom: 30px;
+    box-shadow: var(--shadow);
+}
+
+.main-header h1 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    margin-bottom: 12px;
+}
+
+/* تنسيق سطر بيانات الطالبة */
+.student-info {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    display: inline-block;
+    background-color: var(--bg-color);
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+}
+
+/* تنسيق الأزرار */
+.interactive-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-family: inherit;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.primary-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.secondary-btn {
+    background-color: var(--secondary-color);
+    color: #ffffff;
+}
+
+.small-btn {
+    padding: 6px 14px;
+    font-size: 0.9rem;
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* صندوق رسالة الترحيب */
+.welcome-box {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--primary-color);
+    min-height: 28px;
+}
+
+/* تنسيق البطاقات والأقسام */
+.card {
+    background-color: var(--card-bg);
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+}
+
+.card h2 {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+}
+
+.section-header h2 {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* تنسيق الجدول المتجاوب */
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: right;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+tr:hover {
+    background-color: rgba(30, 96, 145, 0.06);
+}
+
+/* قائمة المراجع */
+.refs-list {
+    padding-right: 20px;
+}
+
+.refs-list li {
+    margin-bottom: 8px;
+}
+
+/* التذييل */
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    opacity: 0.85;
+    line-height: 1.6;
+}
+
+
